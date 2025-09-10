@@ -30,7 +30,7 @@ Members include:
 
 ### Funding and contributors
 
-Development of the AGVD was funded by [H3ABioNet](https://www.h3abionet.org/), a project within the H3Africa Consortium. 
+Development of the AGVD was originally funded by [H3ABioNet](https://www.h3abionet.org/), a project within the H3Africa Consortium. The resource is now part of the African Genomics Data Hub ([AfriGen-D](https://afrigen-d.org/)) project.
 
 Samples were provided by the H3Africa Consortium, AWI-Gen, and The Egyptian Genome Project
 
