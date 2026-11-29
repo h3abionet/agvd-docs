@@ -64,3 +64,4 @@ header_pages:
 # https://github.com/jekyll/minima/issues/709
 sass:
   quiet_deps: true
+  style: compressed
