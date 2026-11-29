@@ -18,6 +18,12 @@ group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.12"
 end
 
+# Removed from Ruby's default gems in 3.4. Listing them here also silences
+# the "will no longer be part of the default gems" warnings on Ruby 3.3.
+gem "csv"
+gem "base64"
+gem "bigdecimal"
+
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
 # and associated library.
 platforms :mingw, :x64_mingw, :mswin, :jruby do
