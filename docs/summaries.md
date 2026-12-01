@@ -4,9 +4,13 @@ layout: page
 title: Samples
 heading: Sample Info
 # permalink: /summaries/
+# Date the sample counts below were last updated. Change it only when the numbers change.
+counts_updated: 2024-09-12
 ---
 
 ### Count of samples with African ancestry
+
+*Counts as of {{ page.counts_updated | date: '%B %-d, %Y' }}.*
 
 | Region | Country | Count |
 |---|---|---:|
