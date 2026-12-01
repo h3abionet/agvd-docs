@@ -2,25 +2,13 @@
   <data class="u-url" href="{{ "/" | relative_url }}"></data>
 
   <div class="wrapper">
-    <div class="footer-col-wrapper">
-      <div class="footer-col footer-col-1">
-        <footer>
-          <p>
-            <ul>
-              <li>AfriGen-D is funded by NIH Grant Number U24HG012750.</li>
-              <li>H3ABioNet was funded by NIH Common Fund Award / NHGRI Grant Number U41HG006941</li>
-            </ul>
-          </p>
-        </footer>
-      </div>
-      <div class="footer-col footer-col-6">
-      </div>
-      <div class="footer-col footer-col-1" style="align:right">
-          <footer><p><i>updated {{ site.time | date: '%B %d, %Y'  }}</i></p></footer>
-      </div>
-      
+    <div class="footer-row">
+      <ul class="footer-funding">
+        <li>AfriGen-D is funded by NIH Grant Number U24HG012750.</li>
+        <li>H3ABioNet was funded by NIH Common Fund Award / NHGRI Grant Number U41HG006941</li>
+      </ul>
+      <p class="footer-updated"><i>updated {{ site.time | date: '%B %d, %Y' }}</i></p>
     </div>
-
   </div>
 
 </footer>
