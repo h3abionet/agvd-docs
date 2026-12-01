@@ -36,6 +36,6 @@ Samples were provided by the H3Africa Consortium, AWI-Gen, and The Egyptian Geno
 
 ### Links
 
- - AGVD is accessible at [agvd.h3abionet.org](https://agvd.h3abionet.org/)
+ - AGVD is accessible at [agvd.afrigen-d.org](https://agvd.afrigen-d.org/)
  - [Releases](releases)
  - [Map](map)
