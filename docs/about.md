@@ -16,6 +16,7 @@ Members include:
  - Ayton Meintjes (project lead)
  - Wilson Mudaki
  - Chaimae Samtal
+ - Anisah Wahed Ghoorah
  - Mamana Mbiyavanga
  - Davis Todt
  - Olabode Ajayi
