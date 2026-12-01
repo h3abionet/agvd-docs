@@ -2,7 +2,6 @@
 
 layout: page
 title: Samples
-heading: Sample Info
 # permalink: /summaries/
 # Date the sample counts below were last updated. Change it only when the numbers change.
 counts_updated: 2024-09-12

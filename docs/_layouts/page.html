@@ -4,9 +4,11 @@ layout: default
 ---
 <article class="post">
 
+  {% if page.heading %}
   <header class="post-header">
     <h6 class="post-title">{{ page.heading | escape }}</h6>
   </header>
+  {% endif %}
 
   <div class="post-content">
     {{ content }}
