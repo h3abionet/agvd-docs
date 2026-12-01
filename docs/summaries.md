@@ -8,28 +8,36 @@ heading: Sample Info
 
 ### Count of samples with African ancestry
 
-| Country | Count | Region |
-|---|---:|---|
-| Cameroon | 24 | Central |
-| Central African Republic | 26 | Central |
-| DRC | 13 | Central |
-| Sudan | 2 | Central |
-| Kenya | 108 | Eastern |
-| Tanzania | 10 | Eastern |
-| Barbados | 96 | Ex-Africa |
-| United States | 61 | Ex-Africa |
-| Algeria | 28 | Northern |
-| Egypt | 10 | Northern |
-| Western Sahara | 2 | Northern |
-| Botswana | 54 | Southern |
-| Namibia | 7 | Southern |
-| South Africa | 207 | Southern |
-| Burkina Faso | 33 | Western |
-| Gambia | 115 | Western |
-| Ghana | 26 | Western |
-| Guinea | 20 | Western |
-| Nigeria | 727 | Western |
-| Senegal | 2 | Western |
-| Sierra Leone | 87 | Western |
-| **Total** | **1658** | |
+| Region | Country | Count |
+|---|---|---:|
+| Northern | Algeria | 28 |
+|  | Egypt | 10 |
+|  | Western Sahara | 2 |
+| | **Subtotal** | **40** |
+| Western | Burkina Faso | 33 |
+|  | Gambia | 115 |
+|  | Ghana | 26 |
+|  | Guinea | 20 |
+|  | Nigeria | 727 |
+|  | Senegal | 2 |
+|  | Sierra Leone | 87 |
+| | **Subtotal** | **1010** |
+| Central | Cameroon | 24 |
+|  | Central African Republic | 26 |
+|  | DRC | 13 |
+|  | Sudan | 2 |
+| | **Subtotal** | **65** |
+| Eastern | Kenya | 108 |
+|  | Tanzania | 10 |
+| | **Subtotal** | **118** |
+| Southern | Botswana | 54 |
+|  | Namibia | 7 |
+|  | South Africa | 207 |
+| | **Subtotal** | **268** |
+| Ex-Africa[^ex-africa] | Barbados | 96 |
+|  | United States | 61 |
+| | **Subtotal** | **157** |
+| | **Total** | **1658** |
+
+[^ex-africa]: Ex-Africa means samples with African ancestry collected outside the African continent.
 
